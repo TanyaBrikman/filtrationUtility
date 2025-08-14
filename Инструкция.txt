@@ -1,3 +1,15 @@
-Версия Java: 21.0.8
+Версия Java: 21.0.8 (GraalVM JDK 21.0.8)
 Система сборки: Gradle
 Версия Gradle:  8.10
+
+1. Перейдите в папку с проектом:
+   cd C:\<полный\путь\до\папки>\filtrationUtility
+
+2. Выполните команду, чтобы создать jar файл:
+  C:\<полный\путь\до\папки>\.jdks\graalvm-jdk-21.0.8\bin\java.exe .\gradlew.bat jar
+
+3. После успешной сборки JAR-файл появится в папке проекта:
+  build\libs\filtrationUtility-1.0-SNAPSHOT.jar
+
+4. Запустите программу:
+  C:\<полный\путь\до\папки>\.jdks\graalvm-jdk-21.0.8\bin\java.exe -jar build\libs\filtrationUtility-1.0-SNAPSHOT.jar -p result- -f <полный\путь\до\файла.txt>
